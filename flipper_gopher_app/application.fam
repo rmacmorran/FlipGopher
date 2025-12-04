@@ -1,0 +1,19 @@
+App(
+    appid="gopher_browser",
+    name="Gopher Browser",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="gopher_app",
+    stack_size=4 * 1024,
+    fap_category="Network",
+    fap_description="Browse Gopher sites via WiFi Dev Board",
+    fap_author="rmacmorran",
+    fap_weburl="https://github.com/rmacmorran/flipperzerogopher",
+    fap_version="1.0",
+    requires=[
+        "gui",
+        "storage",
+    ],
+    provides=[
+        "gopher_browser",
+    ],
+)

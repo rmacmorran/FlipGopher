@@ -1,0 +1,138 @@
+{
+  "bookmarks": [
+    {
+      "name": "Floodgap Systems (Main Portal)",
+      "host": "gopher.floodgap.com",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Portal"
+    },
+    {
+      "name": "Veronica-2 Search Engine",
+      "host": "gopher.floodgap.com",
+      "port": 70,
+      "selector": "/7/v2/vs",
+      "type": "7",
+      "category": "Search"
+    },
+    {
+      "name": "txtn.ws - Text News Portal",
+      "host": "txtn.ws",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "News"
+    },
+    {
+      "name": "Gopherpedia (Wikipedia via Gopher)",
+      "host": "gopherpedia.com",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Reference"
+    },
+    {
+      "name": "Project Gutenberg",
+      "host": "dante.pglaf.org",
+      "port": 70,
+      "selector": "/",
+      "type": "1",
+      "category": "Books"
+    },
+    {
+      "name": "CTAN (TeX Archive)",
+      "host": "ftp.icm.edu.pl",
+      "port": 70,
+      "selector": "/packages/tex",
+      "type": "1",
+      "category": "Software"
+    },
+    {
+      "name": "Telefisk (Dilbert & More)",
+      "host": "telefisk.org",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Entertainment"
+    },
+    {
+      "name": "Qualitative Idiosyncratic Xenodochium",
+      "host": "home.quix.us",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Personal"
+    },
+    {
+      "name": "CNN News via Codevoid",
+      "host": "codevoid.de",
+      "port": 70,
+      "selector": "/1/cnn",
+      "type": "1",
+      "category": "News"
+    },
+    {
+      "name": "Cocktails Home",
+      "host": "mozz.us",
+      "port": 7003,
+      "selector": "/",
+      "type": "1",
+      "category": "Food & Drink"
+    },
+    {
+      "name": "Weather: Australian Capital Territory",
+      "host": "gopher.floodgap.com",
+      "port": 70,
+      "selector": "/groundhog/au/nforecast/act",
+      "type": "1",
+      "category": "Weather"
+    },
+    {
+      "name": "SDF Public Access UNIX System",
+      "host": "sdf.org",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Portal"
+    },
+    {
+      "name": "Bitreich Gopher Lawn",
+      "host": "bitreich.org",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Community"
+    },
+    {
+      "name": "Gopher Lawn News",
+      "host": "gopherlawn.net",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "News"
+    },
+    {
+      "name": "The Gopher Project",
+      "host": "gopher.quux.org",
+      "port": 70,
+      "selector": "",
+      "type": "1",
+      "category": "Reference"
+    }
+  ],
+  "categories": [
+    "Portal",
+    "Search",
+    "News",
+    "Reference",
+    "Books",
+    "Software",
+    "Entertainment",
+    "Personal",
+    "Food & Drink",
+    "Weather",
+    "Community"
+  ],
+  "version": "1.0"
+}

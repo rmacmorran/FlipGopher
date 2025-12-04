@@ -1,0 +1,6 @@
+*.fap
+*.o
+*.d
+*.elf
+build/
+.vscode/
